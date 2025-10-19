@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testable Profile Card</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <main>
+    <article class="profile-card" data-testid="test-profile-card">
+      <img src="./image/Passport.png"  alt="Passport photo" class="profile-img" data-testid="profile-image" />
+
+      <h2 data-testid="test-user-name">Sherif Yusuff</h2>
+      
+      <p data-testid="test-user-p">Software developer</p>
+
+      <p data-testid="test-user-bio">
+        A passionate front-end developer focused on building user-friendly and accessible web experiences using HTML, CSS, and JavaScript.
+      </p>
+
+      <p class="time" data-testid="test-user-time"></p>
+
+    <ul class="social-links">
+  <li>
+    <a href="https://twitter.com/sherifyusuff25" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       data-testid="test-user-social-twitter">
+      <i class="fab fa-twitter"></i>
+    </a>
+  </li>
+  <li>
+    <a href="https://github.com/sherifyusuff" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       data-testid="test-user-social-github">
+      <i class="fab fa-github"></i>
+    </a>
+  </li>
+  <li>
+    <a href="https://linkedin.com/in/sherif-yusuff-381b1495" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       data-testid="test-user-social-linkedin">
+      <i class="fab fa-linkedin"></i>
+    </a>
+  </li>
+</ul>
+
+ 
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
